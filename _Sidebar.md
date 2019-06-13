@@ -1,5 +1,4 @@
 :toc:
-:toc-placement!:
 
 Here is my preamble paragraph, but I could really place the TOC anywhere! Lorem ipsum foo bar baz.
 
