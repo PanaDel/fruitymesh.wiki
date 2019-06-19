@@ -1,5 +1,5 @@
 // ifdef::env-github,env-browser[:relfileprefix: pages/]
-:relfileprefix: pages/
+// :relfileprefix: pages/
 = Contents
 
 * <<Quick-Start#,Quick Start>>
