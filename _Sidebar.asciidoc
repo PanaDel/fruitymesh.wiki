@@ -1,3 +1,6 @@
+// *** This file is used in GitHub Wiki for the _Sidebar navigation ***
+
+
 // ifdef::env-github,env-browser[:relfileprefix: pages/]
 // :relfileprefix: pages/
 = Contents
