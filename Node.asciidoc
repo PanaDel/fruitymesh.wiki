@@ -1,4 +1,5 @@
 ifndef::imagesdir[:imagesdir: ../assets/images]
+ifdef::env-github,env-browser[:imagesdir: ./]
 = Node
 
 ModuleId 0

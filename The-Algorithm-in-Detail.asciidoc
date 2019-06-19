@@ -1,4 +1,5 @@
 ifndef::imagesdir[:imagesdir: ../assets/images]
+ifdef::env-github,env-browser[:imagesdir: ./]
 = FruityMesh Algorithm in Detail
 
 ____
