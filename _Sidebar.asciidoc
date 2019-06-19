@@ -4,6 +4,7 @@
 
 * [Quick-Start](https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController)
 * link: https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController
+* <<https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController#,QuickStart>>
 * <<Usage#,Usage>>
 * <<Features#,Features>>
 * <<Developers#,Developers>>
