@@ -2,7 +2,8 @@
 // :relfileprefix: pages/
 = Contents
 
-* [Quick-Start](https://raw.githubusercontent.com/wiki/PanaDel/fruitymesh/Quick-Start.asciidoc)
+* [Quick-Start](https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController)
+* link: https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController
 * <<Usage#,Usage>>
 * <<Features#,Features>>
 * <<Developers#,Developers>>
