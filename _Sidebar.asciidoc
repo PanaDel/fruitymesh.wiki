@@ -2,7 +2,7 @@
 // :relfileprefix: pages/
 = Contents
 
-* <<https://raw.githubusercontent.com/wiki/PanaDel/fruitymesh/Quick-Start.asciidoc#,Quick Start>>
+* [Quick-Start](https://raw.githubusercontent.com/wiki/PanaDel/fruitymesh/Quick-Start.asciidoc)
 * <<Usage#,Usage>>
 * <<Features#,Features>>
 * <<Developers#,Developers>>
