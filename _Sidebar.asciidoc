@@ -2,39 +2,39 @@ ifdef::env-github,env-browser[:relfileprefix: pages/]
 :relfileprefix: pages/
 = Contents
 
-* <<Quick-Start.adoc#,Quick Start>>
-* <<Usage.adoc#,Usage>>
-* <<Features.adoc#,Features>>
-* <<Developers.adoc#,Developers>>
-* <<Specification.adoc#,Specification>>
+* <<Quick-Start#,Quick Start>>
+* <<Usage#,Usage>>
+* <<Features#,Features>>
+* <<Developers#,Developers>>
+* <<Specification#,Specification>>
 
-* <<Modules.adoc#,Modules>>
-** <<AdvertisingModule.adoc#,AdvertisingModule>>
-** <<DebugModule.adoc#,DebugModule>>
-** <<DfuModule.adoc#,DfuModule>>
-** <<EnrollmentModule.adoc#,EnrollmentModule>>
-** <<IoModule.adoc#,IoModule>>
-** <<MeshAccessModule.adoc#,MeshAccessModule>>
-** <<Node.adoc#,Node>>
-** <<ScanningModule.adoc#,ScanningModule>>
-** <<StatusReporterModule.adoc#,StatusReporterModule>>
+* <<Modules#,Modules>>
+** <<AdvertisingModule#,AdvertisingModule>>
+** <<DebugModule#,DebugModule>>
+** <<DfuModule#,DfuModule>>
+** <<EnrollmentModule#,EnrollmentModule>>
+** <<IoModule#,IoModule>>
+** <<MeshAccessModule#,MeshAccessModule>>
+** <<Node#,Node>>
+** <<ScanningModule#,ScanningModule>>
+** <<StatusReporterModule#,StatusReporterModule>>
 
 * Other Classes
-** <<Logger.adoc#,Logger>>
-** <<RecordStorage.adoc#,RecordStorage>>
+** <<Logger#,Logger>>
+** <<RecordStorage#,RecordStorage>>
 
 * Other
-** <<Class-Structure.adoc#,Class Structure>>
-** <<Debugging.adoc#,Debugging>>
-** <<Battery-Consumption.adoc#,Battery Consumption>>
-** <<RecordStorage.adoc#,RecordStorage>>
+** <<Class-Structure#,Class Structure>>
+** <<Debugging#,Debugging>>
+** <<Battery-Consumption#,Battery Consumption>>
+** <<RecordStorage#,RecordStorage>>
 
-* <<The-FruityMesh-Algorithm.adoc#,The FruityMesh Algorithm>>
-** <<The-Algorithm-in-Detail.adoc#,In Detail>>
-** <<Simulator.adoc#,Simulator>>
+* <<The-FruityMesh-Algorithm#,The FruityMesh Algorithm>>
+** <<The-Algorithm-in-Detail#,In Detail>>
+** <<Simulator#,Simulator>>
 
 
-* <<Tutorials.adoc#,Tutorials>>
-** <<Implementing-a-Custom-Module.adoc#,Implementing a Custom Module>>
+* <<Tutorials#,Tutorials>>
+** <<Implementing-a-Custom-Module#,Implementing a Custom Module>>
 
-* <<FAQ.adoc#,FAQ>>
+* <<FAQ#,FAQ>>
