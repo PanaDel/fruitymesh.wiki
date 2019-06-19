@@ -2,41 +2,39 @@
 // :relfileprefix: pages/
 = Contents
 
-* [Quick-Start](https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController)
-* link: https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController[Quick-Start]
-* <<link:https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController#,QuickStart>>
-* <<Usage#,Usage>>
-* <<Features#,Features>>
-* <<Developers#,Developers>>
-* <<Specification#,Specification>>
+* https://github.com/PanaDel/fruitymesh/wiki/AdvertisingController[Quick-Start]
+* https://github.com/PanaDel/fruitymesh/wiki/Usage[Usage]
+* https://github.com/PanaDel/fruitymesh/wiki/Features[Features]
+* https://github.com/PanaDel/fruitymesh/wiki/Developers[Developers]
+* https://github.com/PanaDel/fruitymesh/wiki/Specification[Specification]
 
-* <<Modules#,Modules>>
-** <<AdvertisingModule#,AdvertisingModule>>
-** <<DebugModule#,DebugModule>>
-** <<DfuModule#,DfuModule>>
-** <<EnrollmentModule#,EnrollmentModule>>
-** <<IoModule#,IoModule>>
-** <<MeshAccessModule#,MeshAccessModule>>
-** <<Node#,Node>>
-** <<ScanningModule#,ScanningModule>>
-** <<StatusReporterModule#,StatusReporterModule>>
+* https://github.com/PanaDel/fruitymesh/wiki/Modules[Modules]
+** https://github.com/PanaDel/fruitymesh/wiki/AdvertisingModule[Advertising Module]
+** https://github.com/PanaDel/fruitymesh/wiki/DebugModule[Debug Module]
+** https://github.com/PanaDel/fruitymesh/wiki/DfuModule[Dfu Module]
+** https://github.com/PanaDel/fruitymesh/wiki/EnrollmentModule[EnrollmentModule]
+** https://github.com/PanaDel/fruitymesh/wiki/IoModule[IO Module]
+** https://github.com/PanaDel/fruitymesh/wiki/MeshAccessModule[Mesh Access Module]
+** https://github.com/PanaDel/fruitymesh/wiki/Node[Node]
+** https://github.com/PanaDel/fruitymesh/wiki/ScanningModule[Scanning Module]
+** https://github.com/PanaDel/fruitymesh/wiki/StatusReporterModule[Statusreport Module]
 
 * Other Classes
-** <<Logger#,Logger>>
-** <<RecordStorage#,RecordStorage>>
+** https://github.com/PanaDel/fruitymesh/wiki/Logge[Logger]
+** https://github.com/PanaDel/fruitymesh/wiki/RecordStorage[Record Storage]
 
 * Other
-** <<Class-Structure#,Class Structure>>
-** <<Debugging#,Debugging>>
-** <<Battery-Consumption#,Battery Consumption>>
-** <<RecordStorage#,RecordStorage>>
+** https://github.com/PanaDel/fruitymesh/wiki/Class-Structure[Class Structure]
+** https://github.com/PanaDel/fruitymesh/wiki/Debugging[Debugging]
+** https://github.com/PanaDel/fruitymesh/wiki/Battery-Consumption[Battery Consumption]
+** https://github.com/PanaDel/fruitymesh/wiki/RecordStorage[Record Storage]
 
-* <<The-FruityMesh-Algorithm#,The FruityMesh Algorithm>>
-** <<The-Algorithm-in-Detail#,In Detail>>
-** <<Simulator#,Simulator>>
+* https://github.com/PanaDel/fruitymesh/wiki/The-FruityMesh-Algorithm[The Fruitymesh Algorithm]
+** https://github.com/PanaDel/fruitymesh/wiki/The-Algorithm-in-Detail[In Detail]
+** https://github.com/PanaDel/fruitymesh/wiki/Simulator[Simulator]
 
 
-* <<Tutorials#,Tutorials>>
-** <<Implementing-a-Custom-Module#,Implementing a Custom Module>>
+* https://github.com/PanaDel/fruitymesh/wiki/Tutorials[Tutorials]
+** https://github.com/PanaDel/fruitymesh/wiki/Implementing-a-Custom-Module[Implementing a Custom Module]
 
-* <<FAQ#,FAQ>>
+* https://github.com/PanaDel/fruitymesh/wiki/FAQ[FAQ]
